@@ -1,0 +1,13 @@
+explorer.exe
+ApplicationFrameHost.exe
+TextInputHost.exe
+Nahimic3.exe
+ChatGPT.exe
+devenv.exe
+VsDebugConsole.exe
+WindowsTerminal.exe
+csrss.exe
+interface.exe
+firebase tools.exe
+Code.exe
+Notepad.exe
